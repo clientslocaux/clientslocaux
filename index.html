@@ -1,129 +1,176 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agence Google Ads - Thomas Marketing</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clients Locaux — Agence Google Ads pour artisans & PME</title>
+  <meta name="description" content="Clients Locaux aide artisans, commerçants et PME à obtenir plus de clients grâce à Google Ads : création et gestion des campagnes, landing pages, suivi des conversions et reporting clair." />
+  <link rel="canonical" href="https://clientslocaux.github.io/clientslocaux/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clients Locaux — Agence Google Ads" />
+  <meta property="og:description" content="Plus de clients, moins de temps perdu. Gestion Google Ads, landing pages, suivi des conversions." />
+  <meta property="og:url" content="https://clientslocaux.github.io/clientslocaux/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop" />
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      background-color: #f9f9f9;
-      color: #333;
-    }
-    header {
-      background: linear-gradient(135deg, #2b6cb0, #3182ce);
-      color: #fff;
-      padding: 60px 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      font-size: 1.2em;
-      margin-top: 10px;
-    }
-    .cta-button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background: #fff;
-      color: #2b6cb0;
-      font-weight: bold;
-      text-decoration: none;
-      border-radius: 6px;
-      transition: background 0.3s;
-    }
-    .cta-button:hover {
-      background: #e2e8f0;
-    }
-    section {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 20px;
-      background: #fff;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
-    h2 {
-      color: #2b6cb0;
-    }
-    ul {
-      margin: 10px 0 20px 20px;
-    }
-    .image-center {
-      text-align: center;
-      margin: 20px 0;
-    }
-    .image-center img {
-      max-width: 100%;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      margin-top: 40px;
-      background: #2d3748;
-      color: #fff;
-      font-size: 0.9em;
-    }
+    :root { --brand:#2b6cb0; --brand2:#3182ce; --bg:#f7fafc; --text:#2d3748; --muted:#4a5568; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;text-align:center;padding:64px 20px}
+    header h1{margin:0;font-size:2.4rem}
+    header p{margin:.5rem 0 1.25rem;font-size:1.1rem;opacity:.95}
+    .cta{display:inline-block;background:#fff;color:var(--brand);font-weight:700;padding:12px 20px;border-radius:8px;text-decoration:none}
+    .cta:hover{background:#e2e8f0}
+    main{max-width:980px;margin:0 auto;padding:24px}
+    section{background:#fff;border-radius:12px;padding:24px;margin:20px 0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+    h2{color:var(--brand);margin-top:0}
+    ul{padding-left:20px}
+    .hero-img{border-radius:12px;overflow:hidden;margin-top:16px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+    .hero-img img{display:block;width:100%;height:auto}
+    .grid{display:grid;gap:16px}
+    @media(min-width:820px){.grid-2{grid-template-columns:1fr 1fr}}
+    .muted{color:var(--muted)}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#edf2f7;border-radius:6px;padding:0 .4rem}
+    form{display:grid;gap:12px}
+    input, textarea{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:8px;font-size:1rem}
+    button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:12px 16px;font-weight:700;cursor:pointer}
+    button:hover{background:#245ea0}
+    footer{background:#1a202c;color:#e2e8f0;padding:24px;text-align:center}
+    footer a{color:#c3dafe;text-decoration:none}
+    nav.footer-nav{margin-top:8px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    small, .small{font-size:.85rem; color:#555; line-height:1.5}
+    .legal section{box-shadow:none;background:transparent;padding:0;margin:0}
+    .sep{height:1px;background:#e2e8f0;margin:16px 0}
   </style>
+
+  <!-- Minimal Organization JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Clients Locaux",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop",
+    "url": "https://clientslocaux.github.io/clientslocaux/",
+    "telephone": "+33-7-82-98-71-48",
+    "areaServed": "France",
+    "description": "Agence Google Ads pour artisans, commerçants et PME : création/gestion campagnes, landing pages, suivi et reporting."
+  }
+  </script>
 </head>
 <body>
   <header>
     <h1>Clients Locaux</h1>
-    <p>Agence spécialisée en publicité Google Ads</p>
-    <a href="mailto:pro.thomas.salaun@gmail.com" class="cta-button">Demander un devis</a>
+    <p>Agence spécialisée en publicité Google Ads pour artisans, commerçants et PME</p>
+    <a class="cta" href="#contact">Demander un devis</a>
   </header>
 
-  <section>
-    <h2>🚀 Notre mission</h2>
-    <p>
-      Nous aidons les <strong>artisans, commerçants et PME</strong> à trouver de nouveaux clients
-      grâce à la publicité en ligne (Google Ads). Notre objectif est simple :
-      <em>plus de clients, moins de temps perdu</em>.
-    </p>
-    <div class="image-center">
-      <img src="digitalmarketing.webp" alt="Marketing digital">
-    </div>
-  </section>
+  <main>
+    <section aria-labelledby="mission">
+      <h2 id="mission">🚀 Notre mission</h2>
+      <p>Obtenir pour nos clients plus de prospects qualifiés, plus d’appels, et plus de ventes — sans perdre de temps. Nous concevons et gérons des campagnes Google Ads efficaces, adossées à des <strong>landing pages</strong> claires et à un suivi des <strong>conversions</strong> transparent.</p>
+      <div class="hero-img" role="img" aria-label="Illustration de marketing digital">
+        <img src="digitalmarketing.webp" alt="Marketing digital sur ordinateur portable">
+      </div>
+    </section>
 
-  <section>
-    <h2>✅ Nos services</h2>
-    <ul>
-      <li>Création et gestion de campagnes Google Ads</li>
-      <li>Conception de landing pages pour transformer les visiteurs en clients</li>
-      <li>Suivi et optimisation des résultats (appels, formulaires, ventes)</li>
-      <li>Accompagnement et conseils personnalisés</li>
-    </ul>
-  </section>
+    <section aria-labelledby="services">
+      <h2 id="services">✅ Nos services</h2>
+      <div class="grid grid-2">
+        <div>
+          <ul>
+            <li>Audit et stratégie Google Ads</li>
+            <li>Création & gestion des campagnes (Search, Local, Call Ads)</li>
+            <li>Rédaction d’annonces & extensions</li>
+            <li>Conception de landing pages orientées conversions</li>
+            <li>Mise en place du suivi des appels et formulaires</li>
+            <li>Optimisations continues & A/B tests</li>
+            <li>Reporting mensuel simple et lisible</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="muted">Fonctionnement</h3>
+          <p>Forfait mensuel de gestion (abonnement). Résiliation possible à tout moment. Facturation claire et sécurisée via Stripe.</p>
+          <p class="muted small">Les budgets publicitaires Google sont réglés directement à Google par le client ; nos honoraires couvrent la mise en place, la gestion et l’optimisation des campagnes.</p>
+        </div>
+      </div>
+    </section>
 
-  <section>
-    <h2>📦 Fonctionnement</h2>
-    <p>
-      Nous proposons des <strong>forfaits mensuels de gestion publicitaire</strong>, facturés
-      sous forme d’abonnement. Nos clients bénéficient d’un service clair, transparent et flexible.
-    </p>
-  </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">📍 Contact</h2>
+      <div class="grid grid-2">
+        <div>
+          <p><strong>Entreprise :</strong> Clients Locaux</p>
+          <p><strong>Responsable :</strong> Thomas Salaün</p>
+          <p><strong>SIRET :</strong> 905 372 025 00015</p>
+          <p><strong>Forme juridique :</strong> Micro-entreprise</p>
+          <p><strong>Adresse :</strong> 2 allée des bisquines, 35830 Betton</p>
+          <p><strong>Téléphone :</strong> 07 82 98 71 48</p>
+          <p><strong>Email :</strong> <a href="mailto:pro.thomas.salaun@gmail.com">pro.thomas.salaun@gmail.com</a></p>
+        </div>
+        <div>
+          <!-- Simple form via Formspree (replace with your endpoint) -->
+          <form action="https://formspree.io/f/your-endpoint" method="POST">
+            <input type="text" name="name" placeholder="Votre nom" required />
+            <input type="email" name="email" placeholder="Votre email" required />
+            <input type="tel" name="phone" placeholder="Téléphone (optionnel)" />
+            <textarea name="message" rows="5" placeholder="Décrivez votre besoin (activité, ville, budget pub...)" required></textarea>
+            <input type="hidden" name="_subject" value="Demande de devis — Clients Locaux" />
+            <button type="submit">Envoyer la demande</button>
+            <p class="small muted">En soumettant ce formulaire, vous acceptez notre <a href="#confidentialite">politique de confidentialité</a>.</p>
+          </form>
+          <p class="small">Pas de formulaire ? Écrivez-nous : <span class="kbd">pro.thomas.salaun@gmail.com</span></p>
+        </div>
+      </div>
+    </section>
 
-  <section>
-    <h2>📍 Contact</h2>
-    <p>
-      <strong>Nom :</strong> Thomas Salaün<br>
-      <strong>Email :</strong> pro.thomas.salaun@gmail.com<br>
-      <strong>Téléphone :</strong> 07 82 98 71 48<br>
-      <strong>N° SIRET :</strong> 905 372 025 00015<br>
-    </p>
-  </section>
+    <!-- Legal, CGV & Privacy -->
+    <section class="legal" aria-labelledby="mentions-legales">
+      <h2 id="mentions-legales">🧾 Mentions légales</h2>
+      <div class="sep"></div>
+      <section class="small">
+        <p><strong>Éditeur :</strong> Clients Locaux — Thomas Salaün, micro‑entreprise</p>
+        <p><strong>SIRET :</strong> 905 372 025 00015</p>
+        <p><strong>Adresse :</strong> 2 allée des bisquines, 35830 Betton</p>
+        <p><strong>Email :</strong> pro.thomas.salaun@gmail.com — <strong>Téléphone :</strong> 07 82 98 71 48</p>
+        <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA</p>
+        <p>Directeur de publication : Thomas Salaün</p>
+      </section>
+
+      <h2 id="cgv">📦 Conditions Générales de Vente (CGV) — version courte</h2>
+      <div class="sep"></div>
+      <section class="small">
+        <p><strong>Objet :</strong> Prestations de services en marketing digital (Google Ads, landing pages, suivi des conversions).</p>
+        <p><strong>Prix & paiement :</strong> Honoraires en forfait mensuel. Règlement à échéance mensuelle par carte via Stripe. Les budgets publicitaires Google sont réglés directement à Google par le client.</p>
+        <p><strong>Durée & résiliation :</strong> Contrat mensuel, reconduction tacite. Résiliation possible à tout moment, avec prise d’effet à la fin de la période mensuelle en cours.</p>
+        <p><strong>Limitation de responsabilité :</strong> Les performances publicitaires dépendent de facteurs hors du contrôle de l’agence. Aucune garantie de résultat n’est due.</p>
+      </section>
+
+      <h2 id="confidentialite">🔒 Politique de confidentialité — version courte</h2>
+      <div class="sep"></div>
+      <section class="small">
+        <p><strong>Données collectées :</strong> nom, email, téléphone, contenu du message via le formulaire.</p>
+        <p><strong>Finalité :</strong> répondre aux demandes et établir des propositions commerciales.</p>
+        <p><strong>Durée :</strong> 24 mois maximum après le dernier contact.</p>
+        <p><strong>Destinataires :</strong> uniquement l’éditeur du site. Pas de partage à des tiers.</p>
+        <p><strong>Vos droits :</strong> accès, rectification, suppression — par email à pro.thomas.salaun@gmail.com.</p>
+      </section>
+    </section>
+  </main>
 
   <footer>
-    © 2025 Thomas Marketing - Tous droits réservés
+    <div>© <span id="year"></span> Clients Locaux — Tous droits réservés</div>
+    <nav class="footer-nav small" aria-label="Liens de bas de page">
+      <a href="#mentions-legales">Mentions légales</a> •
+      <a href="#cgv">CGV</a> •
+      <a href="#confidentialite">Politique de confidentialité</a> •
+      <a href="#contact">Contact</a>
+    </nav>
   </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
-
